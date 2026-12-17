@@ -1,0 +1,64 @@
+.form-body {
+  padding-left: 30px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.add-for-container {
+  background-color: #f0f7f4;
+  border: none;
+  border-radius: 12px;
+  display: inline-block;
+  padding: 10px 50px;
+  box-shadow: 0 2px 12px rgba(98, 112, 105, 0.12);
+}
+
+.styled-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+label {
+  font-size: 16px;
+  margin-bottom: 0;
+  font-family: Roboto, arial;
+  color: #3a4a45;
+  font-weight: 500;
+}
+
+input, select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #b0c4bc;
+  background-color: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  font-size: 15px;
+  font-family: Roboto, arial;
+}
+
+input:focus, select:focus {
+  border-color: rgb(53, 173, 147);
+  box-shadow: 0 0 0 3px rgba(53, 173, 147, 0.15);
+  outline: none;
+}
+
+input:required:invalid {
+  border-color: #ff6b6b;
+  box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.15);
+}
+
+select:required:invalid {
+  border-color: #ff6b6b;
+}
+
+input:required:valid {
+  border-color: #b0c4bc;
+}

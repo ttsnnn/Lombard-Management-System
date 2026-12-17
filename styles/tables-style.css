@@ -1,0 +1,268 @@
+body {
+  padding-top: 80px;
+  padding-bottom: 80px;
+  margin: 0;
+  background-color: rgb(244, 255, 249);
+  color: #1a2e28;
+  font-size: 15px;
+  font-family: Roboto, arial;
+}
+
+.btn-add-search {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.btn-add,
+.btn-search {
+  margin: 20px;
+  cursor: pointer;
+  padding: 8px 22px;
+  font-size: 15px;
+  font-weight: 500;
+
+  background-color: #e8e8e8;
+  border: 1.5px solid #b0c4bc;
+  border-radius: 8px;
+
+  transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.btn-add:hover {
+  background-color: #d0d0d0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.search-input {
+  padding: 8px 22px 8px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #b0c4bc;
+  font-size: 15px;
+  font-family: Roboto, arial;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-input:focus {
+  border-color: rgb(53, 173, 147);
+  box-shadow: 0 0 0 3px rgba(53, 173, 147, 0.15);
+  outline: none;
+}
+
+.btn-delete,
+.btn-edit {
+  display: inline-block;
+  background-color: rgb(111, 184, 206);
+  padding: 4px 10px;
+  border: 1.5px solid #7abcd4;
+  border-radius: 6px;
+  width: 70px;
+  text-align: center;
+
+  color: #1a2e28;
+  text-decoration: none;
+  font-size: 14px;
+
+  transition: background-color 0.2s, box-shadow 0.2s;
+  margin-right: 6px;
+}
+
+.btn-edit {
+  background-color: rgb(206, 111, 111);
+  border-color: #c47a7a;
+}
+
+.btn-delete:hover {
+  background-color: rgb(134, 201, 221);
+  box-shadow: 0 2px 6px rgba(111, 184, 206, 0.4);
+}
+
+.btn-edit:hover {
+  background-color: rgb(230, 140, 140);
+  box-shadow: 0 2px 6px rgba(206, 111, 111, 0.4);
+}
+
+.btn-search {
+  background-color: rgb(112, 172, 106);
+  border-color: #7ab574;
+  color: #fff;
+}
+
+.btn-search:hover {
+  background-color: rgb(90, 150, 85);
+}
+
+.btn-cancel {
+  color: #1a2e28;
+  text-decoration: none;
+  background-color: rgb(206, 111, 111);
+  padding: 8px 22px;
+  border: 1.5px solid #c47a7a;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.btn-cancel:hover {
+  background-color: rgb(185, 75, 75);
+}
+
+table {
+  width: 100%;
+  background-color: #fff;
+  border-collapse: collapse;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+}
+
+th,
+td {
+  text-align: left;
+  border: 1px solid #ccddd7;
+  padding: 8px 12px;
+}
+
+th {
+  background-color: rgb(220, 248, 240);
+  font-weight: 600;
+  color: #1a4a3a;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+}
+
+tr:hover td {
+  background-color: #f0faf6;
+}
+
+.tables-container {
+  display: flex;
+  flex-direction: row;
+  background-color: #f0f7f4;
+  border: none;
+  border-radius: 12px;
+  height: 200px;
+  margin: 70px;
+  padding: 35px;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 12px rgba(98, 112, 105, 0.1);
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 55px;
+  align-items: center;
+}
+
+.table {
+  color: #1a2e28;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.table:hover {
+  color: rgb(29, 163, 129);
+}
+
+textarea {
+  padding: 13px;
+  border-radius: 8px;
+  border: 1.5px solid #b0c4bc;
+  font-family: Roboto, arial;
+  font-size: 15px;
+  resize: vertical;
+  min-height: 100px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+textarea:focus {
+  border-color: rgb(53, 173, 147);
+  box-shadow: 0 0 0 3px rgba(53, 173, 147, 0.15);
+  outline: none;
+}
+
+.query-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: left;
+}
+
+.query-buttons .btn-query-1,
+.query-buttons .btn-query-2,
+.query-buttons .btn-query {
+  background-color: rgb(236, 201, 136);
+  font-size: 16px;
+  text-decoration: none;
+  border: 1.5px solid #c9a96e;
+  border-radius: 8px;
+  padding: 12px 18px;
+  margin: 15px 20px;
+  display: inline-block;
+  color: #2a1a00;
+  transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.query-buttons .btn-query-1:hover {
+  background-color: rgb(220, 182, 110);
+  box-shadow: 0 2px 8px rgba(200, 160, 80, 0.3);
+}
+
+.query-buttons .btn-query-2 {
+  background-color: #ff6b6b;
+  border-color: #e04444;
+  color: #fff;
+}
+
+.query-buttons .btn-query-2:hover {
+  background-color: #e04444;
+  box-shadow: 0 2px 8px rgba(224, 68, 68, 0.3);
+}
+
+.query-buttons .btn-query {
+  background-color: rgb(206, 111, 111);
+  border-color: #c47a7a;
+  padding: 12px 20px;
+  border-radius: 8px;
+  color: #fff;
+}
+
+.query-buttons .btn-query:hover {
+  background-color: rgb(185, 85, 85);
+}
+
+.query-buttons .btn-query-3 {
+  background-color: rgb(111, 184, 206);
+  border: 1.5px solid #7abcd4;
+  border-radius: 8px;
+  font-size: 16px;
+  text-decoration: none;
+  padding: 12px 18px;
+  margin: 15px 20px;
+  display: inline-block;
+  color: #1a2e28;
+  transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.query-buttons .btn-query-3:hover {
+  background-color: rgb(85, 160, 185);
+  box-shadow: 0 2px 8px rgba(111, 184, 206, 0.4);
+}
+
+.query-buttons .btn-query-send {
+  background-color: rgb(100, 180, 120);
+  border: 1.5px solid #4a9a60;
+  border-radius: 8px;
+  font-size: 16px;
+  text-decoration: none;
+  padding: 12px 18px;
+  margin: 15px 20px;
+  display: inline-block;
+  color: #fff;
+  transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.query-buttons .btn-query-send:hover {
+  background-color: rgb(75, 155, 95);
+  box-shadow: 0 2px 8px rgba(100, 180, 120, 0.4);
+}

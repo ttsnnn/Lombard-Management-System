@@ -1,0 +1,60 @@
+.form-body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, rgb(135, 190, 174), rgb(200, 230, 220));
+  font-family: 'Roboto', sans-serif;
+}
+
+.add-for-container {
+  background: white;
+  padding: 35px 45px;
+  border-radius: 16px;
+  width: 350px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.add-for-container h2 {
+  margin-bottom: 24px;
+  color: #1a2e28;
+  font-size: 22px;
+}
+
+.styled-form input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #ccc;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  font-family: Roboto, arial;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+}
+
+.styled-form input:focus {
+  border-color: rgb(53, 173, 147);
+  box-shadow: 0 0 0 3px rgba(53, 173, 147, 0.15);
+  outline: none;
+}
+
+.btn-add {
+  width: 100%;
+  padding: 12px;
+  background-color: rgb(135, 190, 174);
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s, box-shadow 0.2s;
+  color: #fff;
+}
+
+.btn-add:hover {
+  background-color: rgb(100, 160, 140);
+  box-shadow: 0 4px 12px rgba(100, 160, 140, 0.35);
+}

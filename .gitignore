@@ -1,0 +1,21 @@
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+db-connection.php
+
+# Database backups and dumps
+*.sql
+*.sql.zip
+*.bak
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
